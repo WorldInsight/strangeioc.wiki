@@ -2,7 +2,7 @@
 
 > Strange attractors create predictable patterns, often in chaotic systems.
 
-Strange is a super-lightweight and highly extensible Inversion-of-Control (IoC) framework, written specifically for C# and Unity. We'€™ve validated Strange on web, standalone, and iOS. We're not currently developing for Android, but we're fairly certain it'll run just fine there, too (er, please let us know!!!).
+Strange is a super-lightweight and highly extensible Inversion-of-Control (IoC) framework, written specifically for C# and Unity. We've validated Strange on web, standalone, and iOS. We're not currently developing for Android, but we're fairly certain it'll run just fine there, too (er, please let us know!!!).
 
 * [Overview](http://thirdmotion.github.com/strangeioc/exec.html
 * [StrangeIoC documentation](http://thirdmotion.github.com/strangeioc/docs/html/index.html)
@@ -45,8 +45,8 @@ In addition to organizing your project into a sensible structure, Strange offers
 * Separate UnityEngine code from the rest of your app.
   * Improves portability
   * Improves unit testability
-* A common event bus makes information flow easy and highly decoupled. (Note: Unityâ€™s SendMessage method does this, of course, but itâ€™s dangerous as all get-out. I may write a whole article on just this topic at some point.)
-* The extensible binder really is amazing (a friend used to tell me â€œitâ€™s good to like your own cookinâ€™!â€). The number of things you can accomplish with the tiny core framework would justify Strange all on its own.
+* A common event bus makes information flow easy and highly decoupled. (Note: Unity's SendMessage method does this, of course, but it's dangerous as all get-out. I may write a whole article on just this topic at some point.)
+* The extensible binder really is amazing (a friend used to tell me "it's good to like your own cookin'"). The number of things you can accomplish with the tiny core framework would justify Strange all on its own.
 * Multiple contexts allow you to â€œbootstrapâ€ subcomponents so they operate fine either on their own or as an integrated part. This can hugely speed up your development process and allow developers to work in isolation, then integrate in later stages of development.
 * Get rid of platform-specific #IF...#ELSE constructs in your code. IoC allows you to write whole concrete implementations correctly, then bind the ones you want to use at compile time or at run time. (As with other forms of binding, #IF...#ELSE clauses can be isolated into a single class and away from the rest of your code.)
 
