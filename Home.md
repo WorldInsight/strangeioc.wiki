@@ -4,12 +4,12 @@
 
 Strange is a super-lightweight and highly extensible Inversion-of-Control (IoC) framework, written specifically for C# and Unity. We've validated Strange on web, standalone, and iOS. We're not currently developing for Android, but we're fairly certain it'll run just fine there, too (er, please let us know!!!).
 
-* [Overview](http://thirdmotion.github.com/strangeioc/exec.html)
-* [StrangeIoC documentation](http://thirdmotion.github.com/strangeioc/docs/html/index.html)
-* [The Big, Strange How-To](http://thirdmotion.github.com/strangeioc/TheBigStrangeHowTo.html)
-* [Do you use RobotLegs? You're in luck! This Strange page is for you!](http://thirdmotion.github.com/strangeioc/rl.html)
-* [FAQ](http://thirdmotion.github.com/strangeioc/faq.html)
-* [Feature requests/Bug reports](https://github.com/thirdmotion/strangeioc/issues)
+* [Overview](http://strangeioc.github.com/strangeioc/exec.html)
+* [StrangeIoC documentation](http://strangeioc.github.com/strangeioc/docs/html/index.html)
+* [The Big, Strange How-To](http://strangeioc.github.com/strangeioc/TheBigStrangeHowTo.html)
+* [Do you use RobotLegs? You're in luck! This Strange page is for you!](http://strangeioc.github.com/strangeioc/rl.html)
+* [FAQ](http://strangeioc.github.com/strangeioc/faq.html)
+* [Feature requests/Bug reports](https://github.com/strangeioc/strangeioc/issues)
 
 It contains the following features, most of which are optional:
 
