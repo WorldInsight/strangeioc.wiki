@@ -32,6 +32,6 @@ TBD. Work is done on Will's private repo.
 
 **8. Review PR on reducing allocs.** (needs review)
 
-**9. Create Contexts/Views capable of running in Unity Editor editor extensions**
+**9. Create Contexts/Views capable of running in Unity Editor extensions**
 
 WIP.
