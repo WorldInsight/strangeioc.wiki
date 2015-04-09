@@ -28,19 +28,21 @@ Work complete on branch unity5 (needs review)
 
 NOW ON TIP
 
-**6. Promise (like Angular $q)**
+**6. Promise **
 
-TBD. Work is done on Will's private repo.
+Adding progress callback.
 
 **8. Bindable (declare an object Bindable)**
 
-TBD. Work is done on Will's private repo.
+Gist created. Won't be merged to main repo.
 
 **7. Cleanup work on Signals, including RemoveAllListeners**
 
-TBD. Work is done on Will's private repo.
+Needs one test for AddOnce.
 
 **8. Review PR on reducing allocs.** (needs review)
+
+TBD.
 
 **9. Create Contexts/Views capable of running in Unity Editor extensions**
 
