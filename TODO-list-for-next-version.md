@@ -30,7 +30,7 @@ NOW ON TIP
 
 **6. Promise **
 
-Adding progress callback.
+PR awaiting review: feature/promise
 
 **8. Bindable (declare an object Bindable)**
 
@@ -38,11 +38,11 @@ Gist created. Won't be merged to main repo.
 
 **7. Cleanup work on Signals, including RemoveAllListeners**
 
-Needs one test for AddOnce.
+PR awaiting review: feature/signal-improvements
 
 **8. Review PR on reducing allocs.** (needs review)
 
-TBD.
+PR awaiting review fix/signal-alloc
 
 **9. Create Contexts/Views capable of running in Unity Editor extensions**
 
