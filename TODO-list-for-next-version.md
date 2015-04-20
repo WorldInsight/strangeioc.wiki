@@ -1,12 +1,12 @@
 **1. Runtime bindings (allow bindings via JSON)**
 
-FEATURE COMPLETE on branch json-binding (needs review)
+FEATURE COMPLETE ~~on branch json-binding (needs review)~~
 
 NOW ON TIP
 
 **2. Naming inversion (allow named injections to be specified in the Context rather than the client class)**
 
-FEATURE COMPLETE on branch invert-names (needs review)
+FEATURE COMPLETE ~~on branch invert-names (needs review)~~
 
 NOW ON TIP
 
@@ -16,27 +16,27 @@ NOW ON TIP
 
 **4. ListensTo (Convenience method for binding Mediation methods to specific Signals)**
 
-WORK COMPLETE on branch feature/listens-to (REVIEWED. Needs some testing due to changes to ReflectionBinder)
+WORK COMPLETE ~~on branch feature/listens-to (REVIEWED. Needs some testing due to changes to ReflectionBinder)~~
 
 NOW ON TIP
 
 **5. Update examples to Unity5 (remove deprecated references)**
 
-Work complete on branch unity5 (needs review)
+Work complete ~~on branch unity5 (needs review)~~
 
 NOW ON TIP
 
-**6. Promise **
+**6. Promise**
 
 PR awaiting review: feature/promise.
 
 UPDATE 4/19: branch is in an odd state. Need Will to help untangle it.
 
-**8. Bindable (declare an object Bindable)**
+**7. Bindable (declare an object Bindable)**
 
 Gist created. Won't be merged to main repo.
 
-**7. Cleanup work on Signals, including RemoveAllListeners**
+**8. Cleanup work on Signals, including RemoveAllListeners**
 
 NOW ON TIP.
 
@@ -55,4 +55,5 @@ UPDATE 4/19: The refactors necessary for this to be achieved are now on tip. Pro
 Issue #142
 
 **11. Support SupplyTo in JSON Bindings**
+
 Complete. Needs review. PR issued.
