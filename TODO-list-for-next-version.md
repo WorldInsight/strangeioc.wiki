@@ -12,8 +12,6 @@ NOW ON TIP
 
 **3. Fix PostConstruct bug**
 
-WORK COMPLETE on branch fix-pc (COMPLETE -- used version from ListensTo feature)
-
 NOW ON TIP
 
 **4. ListensTo (Convenience method for binding Mediation methods to specific Signals)**
@@ -30,7 +28,9 @@ NOW ON TIP
 
 **6. Promise **
 
-PR awaiting review: feature/promise
+PR awaiting review: feature/promise.
+
+UPDATE 4/19: branch is in an odd state. Need Will to help untangle it.
 
 **8. Bindable (declare an object Bindable)**
 
@@ -38,21 +38,21 @@ Gist created. Won't be merged to main repo.
 
 **7. Cleanup work on Signals, including RemoveAllListeners**
 
-PR awaiting review: feature/signal-improvements
+NOW ON TIP.
 
 **8. Review PR on reducing allocs.** (needs review)
 
-PR awaiting review fix/signal-alloc
+NOW ON TIP
 
 **9. Create Contexts/Views capable of running in Unity Editor extensions**
 
-WIP.
+WIP. Make sure we support ListensTo for Editor Extensions
+
+UPDATE 4/19: The refactors necessary for this to be achieved are now on tip. Propose that this work go into a separate extensions repo, as it's something not directly related to the main StrangeIoC use case.
 
 **10. Bug fix: Ensure only one Mediator of a Type**
 
 Issue #142
 
-**11. Resolutions of features**
-
-- Support ListensTo for Editor Extensions
-- Support SupplyTo in JSON Bindings
+**11. Support SupplyTo in JSON Bindings**
+Complete. Needs review. PR issued.
