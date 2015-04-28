@@ -56,4 +56,8 @@ Issue #142
 
 **11. Support SupplyTo in JSON Bindings**
 
-Complete. Needs review. PR issued.
+Complete (branch invert-names). Needs review. PR issued.
+
+**12. Improve setter injection exceptions**
+
+Complete (branch enhancement/prop-injection-exception). Needs review. PR issued.
