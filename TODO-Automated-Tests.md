@@ -1,0 +1,2 @@
+we really should get a build job for this too, as it is public, we might use https://github.com/integrations/travis-ci with an Unity3D Docker image? ;)
+But for testing we just need the `UnityEngine` and `UnityEditor` assemblies in, not a complete editor
