@@ -3,5 +3,6 @@ But for testing we just need the `UnityEngine` and `UnityEditor` assemblies in, 
 
 
 related links
-* https://bintray.com/jenkins/maven/plugins:unity3d-plugin
 * https://github.com/integrations/travis-ci
+* https://jonathan.porta.codes/2015/04/17/automatically-build-your-unity3d-project-in-the-cloud-using-travisci-for-free/
+* https://bintray.com/jenkins/maven/plugins:unity3d-plugin
