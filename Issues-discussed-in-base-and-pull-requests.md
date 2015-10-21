@@ -9,7 +9,7 @@
 # closed
 
 # declined
-* [issue #2|https://github.com/WorldInsight/strangeioc/issues/2]
+* [issue #2](https://github.com/WorldInsight/strangeioc/issues/2)
 
 # we might contribute to
 * https://github.com/strangeioc/strangeioc/issues/122 since we have some Framework Extensions in our code that solves this, yes it's a general problem that might be solved in the strange core and not in project
