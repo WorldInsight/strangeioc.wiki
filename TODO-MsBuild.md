@@ -1,7 +1,7 @@
 
 * currently the solutions are manually updated and not using helpful directives like
 
-```
+ ```
   <ItemGroup>
     <Compile Include="StrangeIoC\scripts\**\*.cs">
       <Link>StrangeIoC\%(RecursiveDir)\%(FileName)</Link>
