@@ -5,4 +5,4 @@ packages.config
 obj/
 
 *.suo
-*.DotSettings.user```
+*.DotSettings.user
