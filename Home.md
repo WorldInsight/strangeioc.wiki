@@ -12,3 +12,5 @@
 * [Releases and Tags](Releases---Tags)
 * [TODO](TODO)
  * [TODO .gitignore](TODO-.gitignore)
+ * [TODO MsBuild](TODO-MsBuild)
+ * [TODO Automated Tests](TODO-Automated-Tests)
