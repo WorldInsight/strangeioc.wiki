@@ -13,3 +13,4 @@
 
 * the solution not builds clean DLLs with correct versions
  * no Properties maintained atm
+ * Documentation should automatically get the same version as the code / DLL
