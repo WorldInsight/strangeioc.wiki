@@ -1,7 +1,7 @@
 # Welcome to the StrangeIoC Wiki fork from WorldInsight
 
 ## some notes first
-1. this is a fork made by the team of the [DBSystel GmbH](http://www.dbsystel.de) (the internal ICT partner of [DeutscheBahn](http://www.deutschebahn.com)) product [WorldInsight](http://WorldInsight.dbsystel.de)
+1. this is a fork made by the development team at [DBSystel GmbH](http://www.dbsystel.de) (the internal ICT partner of [DeutscheBahn](http://www.deutschebahn.com)) of the product [WorldInsight](http://WorldInsight.dbsystel.de)
 2. although most commits are made by [@childnode](https://github.com/childnode), he is not the only developer ;)
 3. we plan or begin to contribute and discuss features to be merged on the [official StrangeIoC repository](https://github.com/strangeioc/strangeioc/issues)
 4. since we are a small team, we don't have currently much time for officially supporting this fork, so the [github issue tracker for WorldInsight/strangeioc](https://github.com/WorldInsight/strangeioc/issues) is someway more a tool for ourself to track issues only regarding this fork or dev work on it
