@@ -8,9 +8,10 @@
 5. if you're interested in modern technology or software development in general and looking for a new job: go get for one at http://www.dbsystel.de/dbsystel/Karriere/ :)
 
 ## ToC
-* [Branches](Branches)
-* [Releases and Tags](Releases---Tags)
-* [TODO](TODO)
- * [TODO .gitignore](TODO-.gitignore)
- * [TODO MsBuild](TODO-MsBuild)
- * [TODO Automated Tests](TODO-Automated-Tests)
+* [[Branches]]
+* [[Releases and Tags]]
+* [[Issues discussed in base and pull requests]]
+* [[TODO]]
+ * [[TODO .gitignore]]
+ * [[TODO MsBuild]]
+ * [[TODO Automated Tests]]
