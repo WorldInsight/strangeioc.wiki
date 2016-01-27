@@ -13,7 +13,9 @@ The base idea is
 :warning: currently not maintained clearly, see [issue #1](https://github.com/WorldInsight/strangeioc/issues/1) and what is said about the tags in [[Releases and Tags]]
 
 ## `feature/CrossContext_injection_and_binding`
-:warning: includes a not-develop-merged reverse patch at the tip: see issue #1
+:warning: includes a not-develop-merged reverse patch at the tip: see -[issue #1](https://github.com/WorldInsight/strangeioc/issues/1)- public [issue #189](https://github.com/strangeioc/strangeioc/issues/189)
+
+canceled for 
 
 ## `feature/GenericAttributeScanner`
 That's our main "feature" branch where most of work and the most thing of interest is in.
